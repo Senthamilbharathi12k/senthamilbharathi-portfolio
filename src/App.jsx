@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -18,6 +18,15 @@ function App() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
+
+    const pageTitles = {
+      "/": "SB | HOME",
+      "/about": "SB | ABOUT",
+      "/projects": "SB | PROJECTS",
+      "/certifications": "SB | CERTIFICATIONS",
+    };
+
+    document.title = pageTitles[location.pathname] || "SB | HOME";
   }, [location.pathname]);
 
   const toggleTheme = () => {
@@ -44,4 +53,3 @@ function App() {
 }
 
 export default App;
-
