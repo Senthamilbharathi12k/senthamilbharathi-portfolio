@@ -1,0 +1,425 @@
+.navbar-wrapper {
+  position: fixed;
+  top: 24px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 0 24px;
+  box-sizing: border-box;
+  transition: top 0.4s ease;
+}
+
+.navbar-container {
+  width: min(1100px, 100%);
+  min-height: 66px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  transition: all 0.4s ease;
+}
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+.profile-avatar {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--ice-blue);
+  color: var(--midnight-blue);
+  font-size: 14px;
+  font-weight: 800;
+  border: 2px solid var(--glass-border);
+  flex-shrink: 0;
+}
+
+.profile-name {
+  font-size: 14px;
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  max-width: 180px;
+  opacity: 1;
+  transition: max-width 0.4s ease, opacity 0.3s ease;
+}
+
+.navbar-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid var(--glass-border);
+  border-radius: 50px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 8px 30px var(--shadow-color);
+  transition: all 0.4s ease;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border-radius: 30px;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 550;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.nav-link:hover {
+  color: var(--ice-blue);
+  transform: translateY(-2px);
+}
+
+.nav-link.active {
+  background: var(--ice-blue);
+  color: var(--midnight-blue);
+}
+
+.nav-divider {
+  width: 1px;
+  height: 25px;
+  background: var(--glass-border);
+  margin: 0 5px;
+}
+
+.theme-toggle {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--ice-blue);
+  color: var(--midnight-blue);
+  transform: rotate(15deg);
+}
+
+.say-hello-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 19px;
+  border-radius: 30px;
+  background: var(--ice-blue);
+  color: var(--midnight-blue);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  flex-shrink: 0;
+}
+
+.say-hello-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(169, 228, 255, 0.25);
+}
+
+.hello-icon {
+  transition: transform 0.3s ease;
+}
+
+.say-hello-button:hover .hello-icon {
+  transform: rotate(-18deg);
+}
+
+/* Compact navbar after scrolling */
+
+.navbar-wrapper.scrolled {
+  top: 12px;
+}
+
+.navbar-wrapper.scrolled .navbar-container {
+  justify-content: center;
+  gap: 12px;
+}
+
+.navbar-wrapper.scrolled .profile-name {
+  max-width: 0;
+  opacity: 0;
+}
+
+.navbar-wrapper.scrolled .navbar-pill {
+  padding: 6px 8px;
+}
+
+.navbar-wrapper.scrolled .say-hello-button {
+  width: 43px;
+  min-width: 43px;
+  height: 43px;
+  min-height: 43px;
+  padding: 0;
+}
+
+.navbar-wrapper.scrolled .say-hello-text {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .navbar-wrapper {
+    top: 12px;
+    padding: 0 12px;
+  }
+
+  .navbar-container {
+    gap: 8px;
+  }
+
+  .profile-name {
+    display: none;
+  }
+
+  .profile-avatar {
+    width: 39px;
+    height: 39px;
+  }
+
+  .navbar-pill {
+    gap: 1px;
+    padding: 5px;
+  }
+
+  .nav-link {
+    padding: 9px 8px;
+    gap: 0;
+  }
+
+  .nav-link span {
+    display: none;
+  }
+
+  .nav-link svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .nav-divider {
+    margin: 0 2px;
+  }
+
+  .theme-toggle {
+    width: 34px;
+    height: 34px;
+  }
+
+  .say-hello-button {
+    width: 39px;
+    min-width: 39px;
+    height: 39px;
+    min-height: 39px;
+    padding: 0;
+  }
+
+  .say-hello-text {
+    display: none;
+  }
+
+  .navbar-wrapper.scrolled {
+    top: 8px;
+  }
+
+  .navbar-wrapper.scrolled .navbar-container {
+    gap: 7px;
+  }
+
+  .navbar-wrapper.scrolled .navbar-pill {
+    padding: 4px;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar-wrapper {
+    padding: 0 7px;
+  }
+
+  .navbar-container {
+    gap: 5px;
+  }
+
+  .nav-link {
+    padding: 8px 6px;
+  }
+
+  .profile-avatar {
+    width: 35px;
+    height: 35px;
+  }
+
+  .say-hello-button {
+    width: 35px;
+    min-width: 35px;
+    height: 35px;
+    min-height: 35px;
+  }
+}
+
+
+/* Navbar typography */
+.navbar,
+.navbar * {
+    font-family: 'Manrope', sans-serif;
+}
+
+
+/* Profile name - subtle medium weight */
+.navbar .profile-name {
+    font-weight: 400;
+    letter-spacing: -0.3px;
+}
+
+
+
+
+/* Actual profile photo */
+.navbar .profile-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 30%;
+    display: block;
+    border: 1px solid rgba(192, 192, 192, 0.25);
+}
+
+/* Name typography only */
+.navbar-wrapper .profile-name {
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.1px;
+}
+
+/* Sharp premium name typography */
+.navbar-wrapper .profile-name {
+    font-family: 'Sora', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: -0.5px;
+}
+
+:root[data-theme="light"] .navbar-profile,
+:root[data-theme="light"] .nav-link,
+:root[data-theme="light"] .theme-toggle {
+  color: var(--navy);
+}
+
+:root[data-theme="light"] .profile-avatar {
+  background: var(--glacier-blue);
+  color: var(--navy);
+  border-color: rgba(12, 27, 72, 0.18);
+}
+
+:root[data-theme="light"] .navbar-pill {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(12, 27, 72, 0.16);
+}
+
+:root[data-theme="light"] .nav-link:hover {
+  color: var(--navy);
+  background: rgba(98, 167, 234, 0.14);
+}
+
+:root[data-theme="light"] .nav-link.active {
+  background: var(--lemon);
+  color: var(--navy);
+}
+
+:root[data-theme="light"] .theme-toggle:hover {
+  background: var(--lemon);
+  color: var(--navy);
+}
+
+:root[data-theme="light"] .say-hello-button {
+  background: var(--lemon);
+  color: var(--navy);
+}
+
+:root[data-theme="light"] .say-hello-button:hover {
+  box-shadow: 0 8px 22px rgba(12, 27, 72, 0.16);
+}
+
+:root[data-theme="light"] .navbar-profile {
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .navbar-profile img {
+  border-color: rgba(28, 28, 28, 0.20);
+  background: var(--off-white);
+}
+
+:root[data-theme="light"] .navbar-pill {
+  background: rgba(247, 245, 240, 0.90);
+  border-color: rgba(28, 28, 28, 0.18);
+}
+
+:root[data-theme="light"] .navbar-pill a {
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .navbar-pill a:hover {
+  background: rgba(28, 28, 28, 0.08);
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .navbar-pill a.active {
+  background: var(--ink-black);
+  color: var(--off-white);
+}
+
+:root[data-theme="light"] .theme-toggle:hover {
+  background: var(--ink-black);
+  color: var(--off-white);
+}
+
+:root[data-theme="light"] .say-hello {
+  background: var(--ink-black);
+  border-color: var(--ink-black);
+  color: var(--off-white);
+}
+
+:root[data-theme="light"] .say-hello:hover {
+  box-shadow: 0 5px 18px rgba(28, 28, 28, 0.16);
+}
+
+:root[data-theme="light"] .say-hello-button {
+  background: var(--ink-black);
+  border-color: var(--ink-black);
+  color: var(--off-white);
+}
+
+:root[data-theme="light"] .say-hello-button .say-hello-text,
+:root[data-theme="light"] .say-hello-button .hello-icon {
+  color: var(--off-white);
+}
+
+:root[data-theme="light"] .say-hello-button:hover {
+  color: var(--off-white);
+  box-shadow: 0 5px 18px rgba(28, 28, 28, 0.16);
+}

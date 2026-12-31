@@ -1,0 +1,188 @@
+﻿.toolkit-section {
+  width: 100%;
+  padding: 65px 0 70px;
+  overflow: hidden;
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.toolkit-container {
+  width: 100%;
+  max-width: 948px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.toolkit-heading {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.toolkit-label {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--text-secondary, var(--text-primary));
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.toolkit-heading h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 38px);
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -1.2px;
+}
+
+.toolkit-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 10px 0 16px;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 5%,
+    #000 95%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 5%,
+    #000 95%,
+    transparent
+  );
+}
+
+.toolkit-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: 58px;
+  animation: toolkit-scroll 100s linear infinite;
+  will-change: transform;
+}
+
+.toolkit-marquee:hover .toolkit-track {
+  animation-play-state: paused;
+}
+
+.toolkit-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  flex-shrink: 0;
+  color: var(--text-primary);
+  font-size: 17px;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0.72;
+  transition: opacity 0.25s ease, color 0.25s ease;
+}
+
+.toolkit-item:hover {
+  color: var(--ice-blue);
+  opacity: 1;
+}
+
+.toolkit-logo {
+  display: block;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  color: currentColor;
+}
+
+.toolkit-image-logo {
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.9;
+}
+
+@keyframes toolkit-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 700px) {
+  .toolkit-section {
+    padding: 48px 0 52px;
+  }
+
+  .toolkit-heading {
+    margin-bottom: 34px;
+  }
+
+  .toolkit-track {
+    gap: 38px;
+    animation-duration: 110s;
+  }
+
+  .toolkit-item {
+    gap: 10px;
+    font-size: 14px;
+  }
+
+  .toolkit-logo {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toolkit-track {
+    animation: none;
+  }
+
+  .toolkit-marquee {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+
+:root[data-theme="light"] .toolkit-section {
+  background: #FFFFFF;
+  color: var(--navy);
+}
+
+:root[data-theme="light"] .toolkit-label {
+  color: rgba(12, 27, 72, 0.68);
+}
+
+:root[data-theme="light"] .toolkit-heading h2 {
+  color: var(--navy);
+}
+
+:root[data-theme="light"] .toolkit-item {
+  color: var(--navy);
+}
+
+:root[data-theme="light"] .toolkit-item:hover {
+  color: var(--glacier-blue);
+}
+
+:root[data-theme="light"] .toolkit-section {
+  background: var(--off-white);
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .toolkit-label {
+  color: rgba(28, 28, 28, 0.68);
+}
+
+:root[data-theme="light"] .toolkit-heading h2,
+:root[data-theme="light"] .toolkit-item {
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .toolkit-item:hover {
+  color: var(--ink-black);
+}

@@ -1,0 +1,464 @@
+﻿.certifications-page {
+  width: 100%;
+  padding: 125px 24px 55px;
+  color: var(--text-primary, #E8E8E8);
+}
+
+.certifications-page-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  align-items: start;
+  gap: 85px;
+}
+
+.certifications-page-sidebar {
+  position: sticky;
+  top: 125px;
+  align-self: start;
+  padding-top: 5px;
+}
+
+.certifications-sidebar-heading {
+  display: block;
+  margin-bottom: 19px;
+  color: var(--text-primary, #E8E8E8);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.certifications-page-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-left: 1px solid rgba(169, 228, 255, 0.22);
+}
+
+.certifications-year-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  color: #C0C0C0;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.certifications-year-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border: 1px solid #A9E4FF;
+  border-radius: 50%;
+  background: transparent;
+  transition: background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.certifications-year-link:hover,
+.certifications-year-link.active {
+  color: #A9E4FF;
+}
+
+.certifications-year-link.active {
+  font-weight: 600;
+}
+
+.certifications-year-link.active .certifications-year-dot {
+  background: #A9E4FF;
+  box-shadow: 0 0 10px rgba(169, 228, 255, 0.45);
+}
+
+.certifications-page-content {
+  min-width: 0;
+}
+
+.certifications-page-heading {
+  margin-bottom: 48px;
+}
+
+.certifications-page-eyebrow {
+  color: #A9E4FF;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.certifications-page-heading h1 {
+  margin: 10px 0 12px;
+  color: var(--text-primary, #F2F2F2);
+  font-size: clamp(56px, 5vw, 72px);
+  font-weight: 600;
+  line-height: 1.2;
+  font-family: "Instrument Serif", Georgia, serif;
+}
+
+.certifications-page-heading p {
+  max-width: 650px;
+  margin: 0;
+  color: #C0C0C0;
+  font-size: clamp(12px, 1.2vw, 14px);
+  line-height: 1.8;
+}
+
+.certifications-year-section {
+  scroll-margin-top: 120px;
+  margin-bottom: 48px;
+}
+
+.certifications-year-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 5px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(169, 228, 255, 0.2);
+}
+
+.certifications-year-heading h2 {
+  margin: 0;
+  color: #A9E4FF;
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.certifications-year-heading span {
+  color: #C0C0C0;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+}
+
+.certifications-detail-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 118px;
+  gap: 22px;
+  align-items: start;
+  padding: 25px 0 27px;
+  border-bottom: 1px solid rgba(169, 228, 255, 0.14);
+}
+
+.certifications-detail-main {
+  min-width: 0;
+}
+
+.certifications-detail-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.certifications-detail-icon {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #A9E4FF;
+}
+
+.certifications-detail-title-row h3 {
+  margin: 0;
+  color: var(--text-primary, #F2F2F2);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.certifications-organization {
+  margin: 7px 0 3px 28px;
+  color: #C0C0C0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.certifications-date {
+  display: block;
+  margin-left: 28px;
+  color: #A9E4FF;
+  font-size: 11px;
+}
+
+.certifications-detail-description {
+  margin: 13px 0 15px 28px;
+  color: #C0C0C0;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.certifications-view-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 28px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(169, 228, 255, 0.4);
+  border-radius: 0;
+  background: transparent;
+  color: #A9E4FF;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.25s ease, border-color 0.25s ease, gap 0.25s ease;
+}
+
+.certifications-view-link:hover:not(:disabled) {
+  gap: 12px;
+  border-bottom-color: #A9E4FF;
+  color: #FFFFFF;
+}
+
+.certifications-view-link:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.certifications-detail-image {
+  width: 118px;
+  height: 86px;
+  overflow: hidden;
+  border: 1px solid rgba(169, 228, 255, 0.18);
+  border-radius: 4px;
+  background: rgba(192, 192, 192, 0.06);
+}
+
+.certifications-detail-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.certifications-detail-image:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 900px) {
+  .certifications-page-container {
+    grid-template-columns: 155px minmax(0, 1fr);
+    gap: 42px;
+  }
+}
+
+@media (max-width: 760px) {
+  .certifications-page {
+    padding: 42px 20px 40px;
+  }
+
+  .certifications-page-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .certifications-page-sidebar {
+    top: 76px;
+    z-index: 5;
+    padding: 12px 0;
+    background: var(--page-background, #101B38);
+  }
+
+  .certifications-sidebar-heading {
+    margin-bottom: 9px;
+  }
+
+  .certifications-page-sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 4px;
+    border-left: 0;
+  }
+
+  .certifications-year-link {
+    width: auto;
+    padding: 7px 10px;
+    border: 1px solid rgba(169, 228, 255, 0.14);
+    border-radius: 3px;
+  }
+
+  .certifications-year-section {
+    scroll-margin-top: 155px;
+  }
+
+  .certifications-page-heading {
+    margin-bottom: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .certifications-page {
+    padding: 32px 16px;
+  }
+
+  .certifications-detail-item {
+    grid-template-columns: minmax(0, 1fr) 82px;
+    gap: 12px;
+    padding: 21px 0;
+  }
+
+  .certifications-detail-image {
+    width: 82px;
+    height: 68px;
+  }
+
+  .certifications-detail-title-row h3 {
+    font-size: 14px;
+  }
+
+  .certifications-detail-description {
+    font-size: 11px;
+    line-height: 1.75;
+  }
+
+  .certifications-organization,
+  .certifications-detail-description,
+  .certifications-date,
+  .certifications-view-link {
+    margin-left: 0;
+  }
+
+  .certifications-detail-title-row {
+    gap: 7px;
+  }
+
+  .certifications-detail-icon {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+html[data-theme="light"] .certifications-page {
+  color: #101B38;
+}
+
+html[data-theme="light"] .certifications-sidebar-heading,
+html[data-theme="light"] .certifications-page-heading h1,
+html[data-theme="light"] .certifications-detail-title-row h3 {
+  color: #101B38;
+}
+
+html[data-theme="light"] .certifications-page-heading p,
+html[data-theme="light"] .certifications-organization,
+html[data-theme="light"] .certifications-detail-description,
+html[data-theme="light"] .certifications-year-heading span {
+  color: #586273;
+}
+
+html[data-theme="light"] .certifications-year-link {
+  color: #586273;
+}
+
+html[data-theme="light"] .certifications-year-link:hover,
+html[data-theme="light"] .certifications-year-link.active,
+html[data-theme="light"] .certifications-date,
+html[data-theme="light"] .certifications-page-eyebrow,
+html[data-theme="light"] .certifications-year-heading h2,
+html[data-theme="light"] .certifications-view-link {
+  color: #245B7A;
+}
+
+html[data-theme="light"] .certifications-page-sidebar {
+  background: #FFFFFF;
+}
+
+.certifications-page-inner {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.certifications-page-heading {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.certifications-page-divider {
+  width: 100%;
+  height: 1px;
+  margin-bottom: 38px;
+  background: rgba(169, 228, 255, 0.22);
+}
+
+
+/* ===== CERTIFICATIONS PAGE LIGHT THEME ===== */
+
+html[data-theme="light"] .certifications-page {
+  background: var(--off-white);
+  color: var(--ink-black);
+}
+
+html[data-theme="light"] .certifications-sidebar-heading,
+html[data-theme="light"] .certifications-page-heading h1,
+html[data-theme="light"] .certifications-detail-title-row h3,
+html[data-theme="light"] .certifications-page-eyebrow,
+html[data-theme="light"] .certifications-year-heading h2,
+html[data-theme="light"] .certifications-year-link:hover,
+html[data-theme="light"] .certifications-year-link.active,
+html[data-theme="light"] .certifications-date,
+html[data-theme="light"] .certifications-view-link {
+  color: var(--ink-black);
+}
+
+html[data-theme="light"] .certifications-page-heading p,
+html[data-theme="light"] .certifications-organization,
+html[data-theme="light"] .certifications-detail-description,
+html[data-theme="light"] .certifications-year-heading span,
+html[data-theme="light"] .certifications-year-link {
+  color: var(--ink-black);
+}
+
+html[data-theme="light"] .certifications-page-sidebar {
+  background: var(--off-white);
+}
+
+html[data-theme="light"] .certifications-page-sidebar nav {
+  border-left-color: rgba(28, 28, 28, 0.2);
+}
+
+html[data-theme="light"] .certifications-year-dot {
+  border-color: var(--ink-black);
+}
+
+html[data-theme="light"] .certifications-year-link.active .certifications-year-dot {
+  background: var(--ink-black);
+  box-shadow: none;
+}
+
+html[data-theme="light"] .certifications-year-link {
+  border-color: rgba(28, 28, 28, 0.16);
+}
+
+html[data-theme="light"] .certifications-year-heading,
+html[data-theme="light"] .certifications-detail-item {
+  border-color: rgba(28, 28, 28, 0.16);
+}
+
+html[data-theme="light"] .certifications-view-link {
+  border-bottom-color: rgba(28, 28, 28, 0.4);
+}
+
+html[data-theme="light"] .certifications-view-link:hover:not(:disabled) {
+  border-bottom-color: var(--ink-black);
+  color: var(--ink-black);
+}
+
+html[data-theme="light"] .certifications-detail-icon {
+  color: var(--ink-black);
+}
+
+html[data-theme="light"] .certifications-detail-image {
+  border-color: rgba(28, 28, 28, 0.16);
+  background: rgba(28, 28, 28, 0.03);
+}
+
+html[data-theme="light"] .certifications-page-divider {
+  background: rgba(28, 28, 28, 0.16);
+}
+
+

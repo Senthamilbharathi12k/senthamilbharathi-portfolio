@@ -1,0 +1,330 @@
+.projects-page {
+  width: 100%;
+  padding: 125px 24px 75px;
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.projects-page-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.projects-page-heading {
+  margin-bottom: 65px;
+}
+
+.projects-page-label {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--ice-blue);
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: clamp(56px, 5vw, 72px);
+  font-weight: 600;
+  letter-spacing: -1.2px;
+}
+
+.projects-page-heading p {
+  max-width: 600px;
+  margin: 0;
+  color: var(--text-secondary);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(12px, 1.2vw, 14px);
+  line-height: 1.2;
+
+  font-weight: 500;}
+
+.projects-showcase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.project-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.project-showcase-reverse .project-showcase-image {
+  order: 2;
+}
+
+.project-showcase-reverse .project-showcase-content {
+  order: 1;
+}
+
+.project-showcase-image {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  background: var(--glass-bg);
+}
+
+.project-showcase-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 11;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.45s ease;
+}
+
+.project-showcase-image:hover img {
+  transform: scale(1.035);
+}
+
+.project-showcase-content h2 {
+  margin: 0 0 9px;
+  color: var(--text-primary);
+  font-family: "Manrope", sans-serif;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.7px;
+}
+
+.project-showcase-subtitle {
+  margin: 0 0 25px;
+  color: var(--ice-blue);
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.project-showcase-detail {
+  margin-top: 19px;
+}
+
+.project-showcase-detail h3 {
+  margin: 0 0 6px;
+  color: var(--text-primary);
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.project-showcase-detail p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.project-showcase-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 23px;
+  margin-top: 25px;
+}
+
+.project-showcase-links a {
+  color: var(--ice-blue);
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.project-showcase-links a:hover {
+  opacity: 0.7;
+}
+
+.project-showcase-links a span {
+  margin-left: 3px;
+}
+
+/* Tablet */
+@media (max-width: 800px) {
+  .projects-page {
+    padding-top: 110px;
+  }
+
+  .projects-showcase-list {
+    gap: 75px;
+  }
+
+  .project-showcase {
+    gap: 28px;
+  }
+
+  .project-showcase-content h2 {
+    font-size: 23px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .projects-page {
+    padding: 100px 20px 55px;
+  }
+
+  .projects-page-heading {
+    margin-bottom: 42px;
+  }
+
+  .projects-page-label {
+    font-size: clamp(56px, 5vw, 72px);
+  }
+
+  .projects-showcase-list {
+    gap: 58px;
+  }
+
+  .project-showcase {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+  }
+
+  .project-showcase-reverse .project-showcase-image,
+  .project-showcase-reverse .project-showcase-content {
+    order: initial;
+  }
+
+  .project-showcase-content h2 {
+    font-size: 24px;
+  }
+
+  .project-showcase-subtitle {
+    margin-bottom: 20px;
+  }
+}
+/* Screenshot frame and hover zoom */
+.project-showcase-image {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  background: var(--glass-bg);
+}
+
+.project-showcase-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 11;
+  object-fit: cover;
+  object-position: top center;
+  transform: scale(1);
+  transition: transform 1.2s ease;
+}
+
+.project-showcase-image:hover img {
+  transform: scale(1.12);
+}
+
+/* GitHub and Live buttons */
+.project-showcase-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.project-showcase-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 19px;
+  border: 1px solid var(--ice-blue);
+  border-radius: 9px;
+  background: var(--ice-blue);
+  color: var(--midnight-blue);
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.project-showcase-links a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(169, 228, 255, 0.2);
+}
+
+.project-showcase-links a span {
+  margin-left: 0;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* Final light Ice Blue project buttons */
+.project-showcase-links a {
+  padding: 11px 20px;
+  border: 1px solid #DDF5FF;
+  border-radius: 10px;
+  background: #DDF5FF;
+  color: #101B38;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(169, 228, 255, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-showcase-links a:hover {
+  background: #DDF5FF;
+  color: #101B38;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(169, 228, 255, 0.25);
+}
+
+/* Projects page section spacing */
+.projects-page-container {
+  margin-bottom: 15px;
+}
+
+/* Keep the email contact section close to the footer */
+body:has(.projects-page) .site-footer {
+  padding-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .projects-page-container {
+    margin-bottom: 15px;
+  }
+
+  body:has(.projects-page) .site-footer {
+    padding-top: 10px;
+  }
+}
+
+
+
+
+
+/* ===== PROJECTS PAGE LIGHT THEME ===== */
+
+:root[data-theme="light"] .projects-page {
+  background: var(--off-white);
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .projects-page-label,
+:root[data-theme="light"] .project-showcase-content h2,
+:root[data-theme="light"] .project-showcase-detail h3,
+:root[data-theme="light"] .project-showcase-subtitle,
+:root[data-theme="light"] .project-showcase-links a {
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .projects-page-heading p,
+:root[data-theme="light"] .project-showcase-detail p {
+  color: var(--ink-black);
+}
+
+:root[data-theme="light"] .project-showcase-image {
+  border-color: rgba(28, 28, 28, 0.16);
+  background: var(--off-white);
+}

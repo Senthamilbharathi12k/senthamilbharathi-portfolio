@@ -1,0 +1,520 @@
+﻿.contact-section {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 65px 24px 55px;
+}
+
+.contact-content {
+  position: relative;
+  min-height: 370px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 65px 24px;
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  background: #C0C0C0;
+  text-align: center;
+}
+
+.contact-content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(
+    #101B38 1px,
+    transparent 1px
+  );
+  background-size: 18px 18px;
+  opacity: 0.09;
+  animation: contactDotsMove 25s linear infinite;
+  pointer-events: none;
+}
+
+.contact-content::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(16, 27, 56, 0.12),
+    transparent 65%
+  );
+  animation: contactGlow 6s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.contact-label {
+  margin-bottom: 12px;
+  color: #101B38;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.contact-heading {
+  margin: 0;
+  color: #101B38;
+  font-family: "Sora", sans-serif;
+  font-size: clamp(38px, 5vw, 48px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.contact-description {
+  margin: 20px 0 30px;
+  color: #101B38;
+  opacity: 0.72;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.contact-email-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-width: 140px;
+  padding: 14px 23px;
+  border: 1px solid var(--ice-blue);
+  border-radius: 50px;
+  background: var(--ice-blue);
+  color: var(--midnight-blue);
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.contact-email-button span {
+  font-size: 20px;
+  line-height: 1;
+  transition: transform 0.3s ease;
+}
+
+.contact-email-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(169, 228, 255, 0.2);
+}
+
+.contact-email-button:hover span {
+  transform: translateX(4px);
+}
+
+@keyframes contactDotsMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 72px 72px;
+  }
+}
+
+@keyframes contactGlow {
+  from {
+    opacity: 0.45;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .contact-section {
+    padding: 55px 24px 45px;
+  }
+
+  .contact-content {
+    min-height: 340px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 40px 16px 35px;
+  }
+
+  .contact-content {
+    min-height: 310px;
+    padding: 45px 20px;
+    border-radius: 15px;
+  }
+
+  .contact-heading {
+    font-size: 38px;
+  }
+
+  .contact-description {
+    max-width: 280px;
+    margin: 17px 0 25px;
+    font-size: 15px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .contact-content::before,
+  .contact-content::after {
+    animation: none;
+  }
+
+  .contact-email-button,
+  .contact-email-button span {
+    transition: none;
+  }
+}
+
+
+/* Dark / Light theme contrast */
+[data-theme="light"] .contact-content {
+  background: #101B38;
+}
+
+[data-theme="light"] .contact-content .contact-label,
+[data-theme="light"] .contact-content .contact-heading,
+[data-theme="light"] .contact-content .contact-description {
+  color: #C0C0C0;
+}
+
+[data-theme="light"] .contact-content::before {
+  background-image: radial-gradient(#101B38 1px, transparent 1px);
+}
+
+[data-theme="light"] .contact-content::after {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(169, 228, 255, 0.12),
+    transparent 65%
+  );
+}
+
+/* Enhanced moving and glowing dots */
+.contact-content::before {
+  background-size: 16px 16px;
+  opacity: 0.22;
+  animation: contactDotsMove 8s linear infinite,
+             contactDotsGlow 2.5s ease-in-out infinite alternate;
+}
+
+.contact-content::after {
+  opacity: 1;
+  animation: contactGlow 3s ease-in-out infinite alternate;
+}
+
+/* Visible dot movement */
+@keyframes contactDotsMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 96px 96px;
+  }
+}
+
+/* Pulsing glow */
+@keyframes contactDotsGlow {
+  from {
+    opacity: 0.16;
+    filter: brightness(1);
+  }
+  to {
+    opacity: 0.42;
+    filter: brightness(1.8);
+  }
+}
+
+/* Highlight behind the central content */
+.contact-content > * {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-content .contact-label,
+.contact-content .contact-heading,
+.contact-content .contact-description {
+  text-shadow: 0 0 14px rgba(169, 228, 255, 0.28);
+}
+
+.contact-email-button {
+  box-shadow: 0 0 14px rgba(169, 228, 255, 0.22);
+}
+
+.contact-email-button:hover {
+  box-shadow: 0 0 24px rgba(169, 228, 255, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-content::before,
+  .contact-content::after {
+    animation: none;
+  }
+}
+/* Strong visible glowing dots */
+.contact-content::before {
+  background-image: radial-gradient(
+    circle,
+    #101B38 1.4px,
+    transparent 1.8px
+  );
+  background-size: 17px 17px;
+  opacity: 0.85;
+  animation:
+    contactDotsMove 5s linear infinite,
+    contactDotsGlow 1.8s ease-in-out infinite alternate;
+}
+
+/* Glowing light behind the content */
+.contact-content::after {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(169, 228, 255, 0.42) 0%,
+      rgba(169, 228, 255, 0.18) 28%,
+      transparent 72%
+    );
+  filter: blur(18px);
+  opacity: 1;
+  animation: contactGlow 2.5s ease-in-out infinite alternate;
+}
+
+/* Pulsating dots */
+@keyframes contactDotsGlow {
+  0% {
+    opacity: 0.45;
+    filter: drop-shadow(0 0 1px rgba(169, 228, 255, 0.2));
+  }
+  100% {
+    opacity: 1;
+    filter: drop-shadow(0 0 5px rgba(169, 228, 255, 0.95));
+  }
+}
+
+/* Moving dots */
+@keyframes contactDotsMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 102px 102px;
+  }
+}
+
+/* Central glow pulse */
+@keyframes contactGlow {
+  from {
+    transform: scale(0.85);
+    opacity: 0.45;
+  }
+  to {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-content::before,
+  .contact-content::after {
+    animation: none;
+  }
+}
+/* Subtle moving dotted background */
+.contact-content::before {
+  background-image: radial-gradient(
+    circle,
+    #101B38 1px,
+    transparent 1.5px
+  );
+  background-size: 19px 19px;
+  opacity: 0.28;
+  filter: drop-shadow(0 0 2px rgba(169, 228, 255, 0.35));
+  animation:
+    contactDotsMove 12s linear infinite,
+    contactDotsGlow 4s ease-in-out infinite alternate;
+}
+
+/* Soft central light */
+.contact-content::after {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(169, 228, 255, 0.18) 0%,
+    rgba(169, 228, 255, 0.07) 35%,
+    transparent 72%
+  );
+  filter: blur(22px);
+  opacity: 0.75;
+  animation: contactGlow 5s ease-in-out infinite alternate;
+}
+
+/* Gentle dotted glow */
+@keyframes contactDotsGlow {
+  0% {
+    opacity: 0.18;
+    filter: drop-shadow(0 0 1px rgba(169, 228, 255, 0.2));
+  }
+  100% {
+    opacity: 0.36;
+    filter: drop-shadow(0 0 3px rgba(169, 228, 255, 0.5));
+  }
+}
+
+/* Slow continuous movement */
+@keyframes contactDotsMove {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 76px 76px;
+  }
+}
+
+/* Mild pulsing light */
+@keyframes contactGlow {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(1.04);
+    opacity: 0.8;
+  }
+}
+
+/* Respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .contact-content::before,
+  .contact-content::after {
+    animation: none;
+  }
+}
+
+/* Compact contact section spacing */
+.contact-section {
+  padding: 40px 24px 15px;
+}
+
+.contact-content {
+  min-height: 300px;
+  padding: 40px 24px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .contact-section {
+    padding: 35px 24px 12px;
+  }
+
+  .contact-content {
+    min-height: 280px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 30px 16px 10px;
+  }
+
+  .contact-content {
+    min-height: 260px;
+    padding: 35px 20px;
+  }
+}
+
+:root[data-theme="light"] .contact-content {
+  background: var(--glacier-blue);
+  border-color: rgba(12, 27, 72, 0.18);
+}
+
+:root[data-theme="light"] .contact-content .contact-label,
+:root[data-theme="light"] .contact-content .contact-heading {
+  color: var(--navy);
+  text-shadow: 0 0 14px rgba(12, 27, 72, 0.12);
+}
+
+:root[data-theme="light"] .contact-content .contact-description {
+  color: rgba(12, 27, 72, 0.76);
+  text-shadow: 0 0 14px rgba(12, 27, 72, 0.10);
+}
+
+:root[data-theme="light"] .contact-content::before {
+  background-image: radial-gradient(
+    circle,
+    var(--navy) 1px,
+    transparent 1.5px
+  );
+  filter: drop-shadow(0 0 2px rgba(12, 27, 72, 0.25));
+}
+
+:root[data-theme="light"] .contact-content::after {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(12, 27, 72, 0.14) 0%,
+    rgba(12, 27, 72, 0.05) 35%,
+    transparent 72%
+  );
+}
+
+:root[data-theme="light"] .contact-email-button {
+  border-color: var(--lemon);
+  background: var(--lemon);
+  color: var(--navy);
+  box-shadow: 0 0 14px rgba(12, 27, 72, 0.12);
+}
+
+:root[data-theme="light"] .contact-email-button:hover {
+  box-shadow: 0 0 24px rgba(12, 27, 72, 0.22);
+}
+
+:root[data-theme="light"] .contact-content {
+  background: var(--off-white);
+  border-color: rgba(28, 28, 28, 0.18);
+}
+
+:root[data-theme="light"] .contact-content .contact-label,
+:root[data-theme="light"] .contact-content .contact-heading {
+  color: var(--ink-black);
+  text-shadow: 0 0 14px rgba(28, 28, 28, 0.08);
+}
+
+:root[data-theme="light"] .contact-content .contact-description {
+  color: rgba(28, 28, 28, 0.76);
+  text-shadow: 0 0 12px rgba(28, 28, 28, 0.06);
+}
+
+:root[data-theme="light"] .contact-content::before {
+  background-image: radial-gradient(circle, var(--ink-black) 1px, transparent 1.5px);
+  filter: drop-shadow(0 0 5px rgba(28, 28, 28, 0.12));
+}
+
+:root[data-theme="light"] .contact-content::after {
+  background: radial-gradient(circle, rgba(28, 28, 28, 0.10), transparent 70%);
+}
+
+:root[data-theme="light"] .contact-email-button {
+  border-color: var(--ink-black);
+  background: var(--ink-black);
+  color: var(--off-white);
+  box-shadow: 0 5px 18px rgba(28, 28, 28, 0.12);
+}
+
+:root[data-theme="light"] .contact-email-button:hover {
+  box-shadow: 0 8px 24px rgba(28, 28, 28, 0.18);
+}
