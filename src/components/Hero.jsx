@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
 import {
   siReact,
@@ -111,17 +111,6 @@ function Hero() {
 
   return (
     <section className="hero-section" id="home">
-      <video
-        className="hero-background-video"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        aria-hidden="true"
-      >
-        <source src="/src/assets/videos/hero-background.mp4" type="video/mp4" />
-      </video>
       <div className="hero-video-overlay" aria-hidden="true"></div>
       <div className="hero-content">
         <h1 className="hero-name">I'm Senthamilbharathi</h1>

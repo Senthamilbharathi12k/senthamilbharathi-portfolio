@@ -1169,3 +1169,11 @@
 
 
 
+
+/* HERO SPOTLIGHT IMAGE BACKGROUND */
+.hero-section {
+  background-image: url("../assets/hero-spotlight-wide.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
