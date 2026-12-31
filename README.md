@@ -1,16 +1,58 @@
-# React + Vite
+# Senthamil Bharathi | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website showcasing my journey, skills, experience, projects, certifications, and achievements in technology.
 
-Currently, two official plugins are available:
+## 🌐 Live Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Coming soon — deploying with Vercel.**
 
-## React Compiler
+## 👩‍💻 About Me
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am Senthamil Bharathi, a Computer Science and Technology graduate interested in Full Stack Development, Data Analytics, and Automation.
 
-## Expanding the ESLint configuration
+I enjoy learning new technologies, solving problems, and building practical digital solutions.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Portfolio Features
+
+- Home page with an interactive hero section
+- About page with my profile and background
+- Projects showcase with project links
+- Certifications and achievements
+- Experience and technical toolkit
+- Dark and light themes
+- Responsive design
+- Resume download
+- Direct Gmail contact links
+
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Git and GitHub
+- n8n
+
+## 📂 Portfolio Sections
+
+- Home
+- About
+- Projects
+- Certifications
+- Experience
+- Toolkit
+- Contact
+
+## 📄 Resume
+
+My resume is available on the portfolio website.
+
+## 📬 Connect With Me
+
+- **GitHub:** https://github.com/Senthamilbharathi12k
+- **LinkedIn:** https://www.linkedin.com/in/senthamilbharathi-k-58a504410
+- **Email:** senthamilbharathi12@gmail.com
+
+---
+
