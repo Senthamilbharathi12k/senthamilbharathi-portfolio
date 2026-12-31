@@ -188,7 +188,7 @@ function AboutPage() {
               </svg>
             </a>
             <a
-              href="/resume.pdf"
+              href="/Senthamil_Bharathi_Resume.pdf"
               download="Senthamil-Bharathi-Resume.pdf"
               aria-label="Download Resume"
               title="Download Resume"
