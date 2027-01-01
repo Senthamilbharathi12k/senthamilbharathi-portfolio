@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Certifications.css";
 
@@ -15,6 +15,7 @@ import mysqlImage from "../assets/certifications/guvi-mysql.png";
 import bootstrapImage from "../assets/certifications/guvi-bootstrap.png";
 import eduTantrImage from "../assets/certifications/edu-tantr-python-powerbi.jpg";
 import googleAiImage from "../assets/certifications/google-generative-ai.jpg";
+import oneMillionPromptersImage from "../assets/certifications/one-million-prompters.jpg";
 
 
 const certifications = [
@@ -108,6 +109,13 @@ const certifications = [
     title: "Python with Power BI Internship",
     organization: "EDU TANTR",
     date: "February ? April 2025",
+  },
+  {
+    id: 14,
+    image: oneMillionPromptersImage,
+    title: "One Million Prompters",
+    organization: "Dubai Future Foundation",
+    date: "January 2027",
   },
 ];
 

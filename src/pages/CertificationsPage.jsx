@@ -18,10 +18,23 @@ import googleAiImage from "../assets/certifications/google-generative-ai.jpg";
 import mysqlImage from "../assets/certifications/guvi-mysql.png";
 import bootstrapImage from "../assets/certifications/guvi-bootstrap.png";
 import eduTantrImage from "../assets/certifications/edu-tantr-python-powerbi.jpg";
+import oneMillionPromptersImage from "../assets/certifications/one-million-prompters.jpg";
 
 const certificationYears = [
   {
-    year: "2026",
+    year: "2027",
+    certificates: [
+      {
+        id: "one-million-prompters",
+        title: "One Million Prompters",
+        organization: "Dubai Future Foundation",
+        date: "January 2027",
+        image: oneMillionPromptersImage,
+        description: "Completed the One Million Prompters Initiative by Dubai Future Foundation.Learned the fundamentals of Artificial Intelligence and Generative AI.Developed prompt engineering skills to create clear and effective AI prompts."
+      },
+    ],
+  },
+  { year: "2026",
     certificates: [
       {
         id: "deloitte",
